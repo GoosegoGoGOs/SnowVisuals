@@ -1,0 +1,74 @@
+{
+  "gui_open": {
+    "category": "master",
+    "sounds": [
+      "snowvisuals:gui_open"
+    ]
+  },
+  "gui_close": {
+    "category": "master",
+    "sounds": [
+      "snowvisuals:gui_close"
+    ]
+  },
+  "sixseven": {
+    "category": "master",
+    "sounds": [
+      "snowvisuals:sixseven"
+    ]
+  },
+  "ios_type": {
+    "category": "master",
+    "sounds": [
+      "snowvisuals:ios_type"
+    ]
+  },
+  "disable": {
+    "category": "master",
+    "sounds": [ "snowvisuals:disable" ]
+  },
+  "disable1": {
+    "category": "master",
+    "sounds": [ "snowvisuals:disable1" ]
+  },
+  "disable2": {
+    "category": "master",
+    "sounds": [ "snowvisuals:disable2" ]
+  },
+  "enable": {
+    "category": "master",
+    "sounds": [ "snowvisuals:enable" ]
+  },
+  "enable1": {
+    "category": "master",
+    "sounds": [ "snowvisuals:enable1" ]
+  },
+  "enable2": {
+    "category": "master",
+    "sounds": [ "snowvisuals:enable2" ]
+  },
+  "kill2": {
+    "category": "master",
+    "sounds": [ "snowvisuals:kill2" ]
+  },
+  "nya": {
+    "category": "master",
+    "sounds": [ "snowvisuals:nya" ]
+  },
+  "skeet": {
+    "category": "master",
+    "sounds": [ "snowvisuals:skeet" ]
+  },
+  "uwu": {
+    "category": "master",
+    "sounds": [ "snowvisuals:uwu" ]
+  },
+  "welcome": {
+    "category": "master",
+    "sounds": [ "snowvisuals:welcome" ]
+  },
+  "bell": {
+    "category": "master",
+    "sounds": [ "snowvisuals:bell" ]
+  }
+}

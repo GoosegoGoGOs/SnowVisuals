@@ -1,0 +1,46 @@
+{
+  "accessWidener": "snowvisuals.accesswidener",
+  "authors": [
+    "SnowVisuals"
+  ],
+  "contact": {
+    "homepage": "https://t.me/fixedproject"
+  },
+  "depends": {
+    "fabric-api": "*",
+    "fabricloader": ">=0.19.3",
+    "java": ">=21",
+    "minecraft": "~1.21.11"
+  },
+  "description": "SnowVisuals — winter visual client for Minecraft 1.21.11",
+  "entrypoints": {
+    "client": [
+      "com.example.snowvisuals.client.SnowVisualsClient"
+    ],
+    "main": [
+      "com.example.snowvisuals.SnowVisuals"
+    ]
+  },
+  "environment": "*",
+  "icon": "assets/snowvisuals/icon.png",
+  "id": "snowvisuals",
+  "jars": [
+    {
+      "file": "META-INF/jars/discord-rpc-release-v3.3.0.jar"
+    },
+    {
+      "file": "META-INF/jars/java-discord-rpc-v2.0.2.jar"
+    },
+    {
+      "file": "META-INF/jars/media-player-info-0.1.0.jar"
+    }
+  ],
+  "license": "All Rights Reserved",
+  "mixins": [
+    "snowvisuals.mixins.json"
+  ],
+  "name": "SnowVisuals",
+  "schemaVersion": 1,
+  "suggests": {},
+  "version": "1.0.2"
+}
